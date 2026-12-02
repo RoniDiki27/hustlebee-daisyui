@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hustle Bee — ruang apresiasi musik Nadin Amizah.">
+<title>Hustle Bee — Music Journal</title>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">@custom-variant dark (&:where(.dark, .dark *));
+html[lang="ar"] body {
+  font-family: "Noto Sans Arabic", sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+html[dir="rtl"] .lg\:text-left { text-align: right !important; }
+html[dir="rtl"] .text-left { text-align: right !important; }
+html[dir="rtl"] .navbar {
+  direction: rtl;
+}
+html[dir="rtl"] .navbar-start { justify-self: end; }
+html[dir="rtl"] .navbar-end { justify-self: start; }
+html[dir="rtl"] .dropdown-end { direction: rtl; }
+html[dir="rtl"] .absolute.left-4 { left: auto; right: 1rem; }
+html[dir="rtl"] .absolute.-left-5 { left: auto; right: -1.25rem; }
+html[dir="rtl"] .absolute.-right-3 { right: auto; left: -0.75rem; }
+html[dir="rtl"] .sm\:left-5 { left: auto; right: 1.25rem; }
+html[dir="rtl"] .timeline-start { text-align: right; }
+html[dir="rtl"] .timeline-end { text-align: right; }
+html[dir="rtl"] .carousel { direction: rtl; }
+html[dir="rtl"] .carousel-item { direction: rtl; }
+html[dir="rtl"] .footer { direction: rtl; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{scroll-behavior:smooth}body{font-family:"Baloo 2",sans-serif}
+.paper{background-image:radial-gradient(#b78b45 .65px,transparent .65px);background-size:17px 17px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+html[lang="ja"] body {
+  font-family: "Noto Sans JP", sans-serif;
+}
+</style>
+<script>
+(()=>{let s=null;try{s=localStorage.getItem("hustlebee-theme")}catch(e){}
+let d=s?s==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+document.documentElement.classList.toggle("dark",d);
+document.documentElement.setAttribute("data-theme",d?"dark":"light")})();
+</script>
+</head>
+<body class="bg-[#fffaf0] text-[#30251d] dark:bg-[#17130f] dark:text-[#f8edda]">
+    <!--RONI DIKI-->
+<!-- NAVBAR: navbar, menu, dropdown, button -->
+<header class="navbar fixed top-0 z-50 border-b border-amber-900/10 bg-base-100/85 px-4 shadow-sm backdrop-blur-lg sm:px-8">
+ <div class="navbar-start"><a href="#home" class="btn btn-ghost gap-2 text-xl font-extrabold"><span class="text-2xl">🐝</span>Hustle Bee</a></div>
+ <div class="navbar-end gap-2">
+  <nav class="hidden lg:block" aria-label="Navigasi utama">
+   <ul class="menu menu-horizontal items-center gap-1 px-1 text-sm font-semibold">
+    <li><a href="#about">Cerita</a></li><li><a href="#albums">Album</a></li><li><a href="#songs">Lagu</a></li><li><a href="#journey">Perjalanan</a></li><li><a href="#gallery">Galeri</a></li>
+   </ul>
+  </nav>
+  <button id="language-toggle" class="btn btn-sm btn-outline border-amber-500" type="button" aria-label="Ganti bahasa Indonesia atau Arab">العربية</button>
+  <button id="theme-toggle" class="btn btn-circle btn-ghost" type="button" aria-label="Aktifkan dark mode" aria-pressed="false"><span id="theme-icon" class="text-xl">🌙</span></button>
+  <div class="dropdown dropdown-end lg:hidden">
+   <button tabindex="0" class="btn btn-square btn-ghost" aria-label="Buka menu">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+   </button>
+   <ul tabindex="0" class="menu dropdown-content z-60 mt-3 w-52 rounded-box bg-base-100 p-2 shadow-xl">
+    <li><a href="#about">Cerita</a></li><li><a href="#albums">Album</a></li><li><a href="#songs">Lagu</a></li><li><a href="#journey">Perjalanan</a></li><li><a href="#gallery">Galeri</a></li>
+   </ul>
+  </div>
+ </div>
+</header>
+<main>
+<section id="home" class="hero paper min-h-[92vh] bg-[#f7e8c9] pt-24 dark:bg-[#2a2119]">
+ <div class="hero-content mx-auto grid w-full max-w-7xl gap-12 px-6 py-16 lg:grid-cols-2 lg:gap-16">
+  <div class="order-2 text-center lg:order-1 lg:text-left">
+   <div class="badge badge-warning badge-outline mb-5 gap-2 px-4 py-4 text-sm font-bold"><span class="h-2 w-2 rounded-full bg-amber-500"></span>A little space for music lovers</div>
+   <p class="mb-3 text-sm font-bold uppercase tracking-[.25em] text-amber-700 dark:text-amber-300">Welcome to Hustle Bee</p>
+   <h1 class="text-5xl font-extrabold leading-[1.08] sm:text-6xl lg:text-7xl">Cerita yang <span class="text-amber-600 dark:text-amber-400">hidup</span><br>lewat musik.</h1>
+   <p class="mx-auto mt-6 max-w-xl text-base leading-8 text-[#6e5a48] dark:text-[#d6c4ae] lg:mx-0">Sebuah halaman kecil untuk mengenal dan menikmati karya Nadin Amizah. Dari lirik yang terasa dekat sampai melodi yang menemani banyak cerita.</p>
+   <div class="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
+    <a href="#albums" class="btn rounded-full border-0 bg-amber-500 px-7 text-[#2d2115] hover:bg-amber-400">Jelajahi Album</a>
+    <a href="#about" class="btn btn-outline rounded-full border-amber-700/50 px-7">Kenali Lebih Dekat</a>
+   </div>
+   <p class="mt-10 text-sm text-base-content/60">♫ Listen closely, feel every story.</p>
+  </div>
+  <div class="order-1 mx-auto w-full max-w-xl lg:order-2">
+   <div class="relative grid grid-cols-5 gap-3">
+    <img src="images/nadin1.png" alt="Foto Nadin Amizah" class="col-span-3 row-span-2 h-85 w-full rounded-4xl object-cover shadow-xl sm:h-110">
+    <img src="images/nadin2.png" alt="Potret Nadin Amizah" class="col-span-2 h-41.25 w-full rounded-4xl object-cover object-[center_25%] shadow-lg sm:h-53.25">
+    <img src="images/nadin3.png" alt="Momen Nadin Amizah" class="col-span-2 h-41.25 w-full rounded-4xl object-cover  object-[center_25%] shadow-lg sm:h-53.25">
+    <div class="absolute -bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-[#fffaf0] px-5 py-3 text-sm font-bold text-[#6d4a24] shadow-lg dark:bg-[#3a2b1d] dark:text-amber-200 sm:left-5 sm:translate-x-0">✨ Music, memories & feelings</div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="about" class="px-6 py-20 sm:py-24">
+ <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
+  <div class="relative mx-auto w-full max-w-md">
+   <div class="absolute -left-5 -top-5 h-28 w-28 rounded-full border-2 border-dashed border-amber-500"></div>
+   <img src="images/nadin4.png" alt="Potret Nadin Amizah" class="relative z-10 h-105 w-full rounded-4xl object-cover object-[center_25%] shadow-2xl">
+   <div class="absolute -bottom-5 -right-3 z-20 badge badge-warning gap-2 px-5 py-4 font-bold shadow-lg">Made of melodies ♡</div>
+  </div>
+  <div>
+   <p class="mb-3 text-sm font-extrabold uppercase tracking-[.2em] text-amber-600 dark:text-amber-400">Behind the songs</p>
+   <h2 class="text-4xl font-extrabold leading-tight sm:text-5xl">Tentang Nadin Amizah</h2>
+   <p class="mt-6 leading-8 text-base-content/70">Nadin Amizah dikenal sebagai penyanyi dan penulis lagu Indonesia yang menghadirkan karya dengan nuansa personal, puitis, dan emosional. Lagu-lagunya sering mengangkat tema keluarga, kasih sayang, kehilangan, pertumbuhan, serta hubungan manusia dengan dirinya sendiri.</p>
+   <p class="mt-4 leading-8 text-base-content/70">Website ini dibuat sebagai ruang apresiasi sederhana. Bukan situs resmi, melainkan kumpulan informasi dan pilihan karya yang menarik untuk didengarkan kembali.</p>
+   <div class="stats stats-vertical mt-8 w-full border border-amber-900/10 bg-base-200/70 shadow-sm sm:stats-horizontal">
+    <div class="stat"><div class="stat-title">Fokus</div><div class="stat-value text-2xl text-amber-600 dark:text-amber-400">Music</div><div class="stat-desc">Karya dan cerita</div></div>
+    <div class="stat"><div class="stat-title">Nuansa</div><div class="stat-value text-2xl text-amber-600 dark:text-amber-400">Poetic</div><div class="stat-desc">Lirik yang personal</div></div>
+    <div class="stat"><div class="stat-title">Tema</div><div class="stat-value text-2xl text-amber-600 dark:text-amber-400">Feelings</div><div class="stat-desc">Cerita kehidupan</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="albums" class="bg-[#f5ead7] px-6 py-20 dark:bg-[#211a14] sm:py-24">
+ <div class="mx-auto max-w-6xl">
+  <div class="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+   <div><p class="mb-2 text-sm font-extrabold uppercase tracking-[.2em] text-amber-700 dark:text-amber-400">Discography corner</p><h2 class="text-4xl font-extrabold sm:text-5xl">Album pilihan</h2></div>
+   <p class="max-w-md text-base-content/65">Dua album yang menjadi bagian penting dalam perjalanan musikal Nadin Amizah.</p>
+  </div>
+  <div class="grid gap-7 md:grid-cols-2">
+   <article class="card overflow-hidden border border-amber-900/10 bg-base-100 shadow-xl transition duration-300 hover:-translate-y-2">
+    <figure class="relative h-72"><img src="images/ultah.png" alt="Visual album Selamat Ulang Tahun" class="h-full w-full object-cover"><span class="badge badge-warning absolute left-4 top-4 border-0 font-bold">2020</span></figure>
+    <div class="card-body"><div class="flex flex-wrap gap-2"><span class="badge badge-outline">Album</span><span class="badge badge-soft badge-warning">Personal stories</span></div><h3 class="card-title text-2xl">Selamat Ulang Tahun</h3><p class="text-base-content/70">Album yang membawa pendengar menyusuri cerita tentang keluarga, masa kecil, penerimaan diri, dan proses bertumbuh.</p><div class="card-actions mt-3 justify-end"><a class="btn btn-warning btn-sm rounded-full" href="https://open.spotify.com/search/Selamat%20Ulang%20Tahun%20Nadin%20Amizah" target="_blank" rel="noopener noreferrer">Cari album ↗</a></div></div>
+   </article>
+   <article class="card overflow-hidden border border-amber-900/10 bg-base-100 shadow-xl transition duration-300 hover:-translate-y-2">
+    <figure class="relative h-72"><img src="images/kotor.png" alt="Visual album Untuk Dunia, Cinta, dan Kotornya" class="h-full w-full object-cover"><span class="badge badge-warning absolute left-4 top-4 border-0 font-bold">2023</span></figure>
+    <div class="card-body"><div class="flex flex-wrap gap-2"><span class="badge badge-outline">Album</span><span class="badge badge-soft badge-warning">Life & love</span></div><h3 class="card-title text-2xl">Untuk Dunia, Cinta, dan Kotornya</h3><p class="text-base-content/70">Album yang mengeksplorasi berbagai sisi kehidupan, cinta, dan pengalaman manusia melalui warna musik serta lirik yang khas.</p><div class="card-actions mt-3 justify-end"><a class="btn btn-warning btn-sm rounded-full" href="https://open.spotify.com/search/Untuk%20Dunia%20Cinta%20dan%20Kotornya" target="_blank" rel="noopener noreferrer">Cari album ↗</a></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="songs" class="px-6 py-20 sm:py-24">
+ <div class="mx-auto max-w-6xl">
+  <div class="mb-9 text-center"><p class="mb-2 text-sm font-extrabold uppercase tracking-[.2em] text-amber-600 dark:text-amber-400">Press play</p><h2 class="text-4xl font-extrabold sm:text-5xl">Lagu yang punya cerita</h2><p class="mx-auto mt-3 max-w-2xl text-base-content/65">Beberapa lagu Nadin Amizah yang dapat kamu jelajahi. Geser daftar ini untuk melihat pilihan lainnya.</p></div>
+  <div class="carousel carousel-center w-full space-x-5 rounded-box pb-6">
+   <div class="carousel-item w-64"><article class="card w-full border border-base-300 bg-base-100 shadow-lg"><figure class="h-52"><img src="images/bertaut.png" alt="Visual lagu Bertaut" class="h-full w-full object-cover"></figure><div class="card-body p-5"><span class="badge badge-warning badge-outline">Lagu pilihan</span><h3 class="card-title">Bertaut</h3><p class="text-sm text-base-content/65">Tentang ikatan, kasih sayang, dan hubungan anak dengan ibu.</p><a class="link link-warning mt-2" href="https://open.spotify.com/search/Bertaut%20Nadin%20Amizah" target="_blank" rel="noopener noreferrer">Temukan lagu ↗</a></div></article></div>
+   <div class="carousel-item w-64"><article class="card w-full border border-base-300 bg-base-100 shadow-lg"><figure class="h-52"><img src="images/sorai.jpg" alt="Visual lagu Sorai" class="h-full w-full object-cover"></figure><div class="card-body p-5"><span class="badge badge-warning badge-outline">Lagu pilihan</span><h3 class="card-title">Sorai</h3><p class="text-sm text-base-content/65">Sebuah lagu tentang merelakan dan menerima perpisahan.</p><a class="link link-warning mt-2" href="https://open.spotify.com/search/Sorai%20Nadin%20Amizah" target="_blank" rel="noopener noreferrer">Temukan lagu ↗</a></div></article></div>
+   <div class="carousel-item w-64"><article class="card w-full border border-base-300 bg-base-100 shadow-lg"><figure class="h-52"><img src="images/rayuanperempuan.jpg" alt="Visual lagu Rayuan Perempuan Gila" class="h-full w-full object-cover"></figure><div class="card-body p-5"><span class="badge badge-warning badge-outline">Lagu pilihan</span><h3 class="card-title">Rayuan Perempuan Gila</h3><p class="text-sm text-base-content/65">Lagu dengan kisah tentang cinta, keraguan, dan penerimaan.</p><a class="link link-warning mt-2" href="https://open.spotify.com/search/Rayuan%20Perempuan%20Gila" target="_blank" rel="noopener noreferrer">Temukan lagu ↗</a></div></article></div>
+   <div class="carousel-item w-64"><article class="card w-full border border-base-300 bg-base-100 shadow-lg"><figure class="h-52"><img src="images/taruh.jpg" alt="Visual lagu Taruh" class="h-full w-full object-cover"></figure><div class="card-body p-5"><span class="badge badge-warning badge-outline">Lagu pilihan</span><h3 class="card-title">Taruh</h3><p class="text-sm text-base-content/65">Pilihan lagu untuk menemani suasana yang lebih tenang.</p><a class="link link-warning mt-2" href="https://open.spotify.com/search/Taruh%20Nadin%20Amizah" target="_blank" rel="noopener noreferrer">Temukan lagu ↗</a></div></article></div>
+   <div class="carousel-item w-64"><article class="card w-full border border-base-300 bg-base-100 shadow-lg"><figure class="h-52"><img src="images/semuaakudi.jpg" alt="Visual lagu Semua Aku Dirayakan" class="h-full w-full object-cover"></figure><div class="card-body p-5"><span class="badge badge-warning badge-outline">Lagu pilihan</span><h3 class="card-title">Semua Aku Dirayakan</h3><p class="text-sm text-base-content/65">Lagu tentang rasa dihargai dan diterima dengan utuh.</p><a class="link link-warning mt-2" href="https://open.spotify.com/search/Semua%20Aku%20Dirayakan" target="_blank" rel="noopener noreferrer">Temukan lagu ↗</a></div></article></div>
+  </div>
+  <p class="mt-2 text-center text-xs text-base-content/50">Click "Temukan Lagu", jika ingin mendengarkan.</p>
+ </div>
+</section>
+<section id="journey" class="bg-[#f5ead7] px-6 py-20 dark:bg-[#211a14] sm:py-24">
+ <div class="mx-auto max-w-5xl">
+  <div class="mb-12 text-center"><p class="mb-2 text-sm font-extrabold uppercase tracking-[.2em] text-amber-700 dark:text-amber-400">A musical journey</p><h2 class="text-4xl font-extrabold sm:text-5xl">Perjalanan bermusik</h2><p class="mx-auto mt-3 max-w-2xl text-base-content/65">Beberapa penanda perjalanan karya yang dapat dikenali dari diskografi Nadin Amizah.</p></div>
+  <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
+   <li><div class="timeline-middle text-amber-600">✦</div><div class="timeline-start mb-10 md:text-end"><time class="font-mono text-sm text-amber-700 dark:text-amber-400">2017</time><div class="text-xl font-extrabold">Awal dikenal publik</div><p class="mt-2 text-sm leading-7 text-base-content/65">Nadin mulai dikenal melalui karya musik dan kolaborasi pada awal perjalanan kariernya.</p></div><hr class="bg-amber-500"></li>
+   <li><hr class="bg-amber-500"><div class="timeline-middle text-amber-600">✦</div><div class="timeline-end mb-10"><time class="font-mono text-sm text-amber-700 dark:text-amber-400">2020</time><div class="text-xl font-extrabold">Selamat Ulang Tahun</div><p class="mt-2 text-sm leading-7 text-base-content/65">Album penuh pertamanya menghadirkan rangkaian lagu dengan tema keluarga, diri sendiri, dan pertumbuhan.</p></div><hr class="bg-amber-500"></li>
+   <li><hr class="bg-amber-500"><div class="timeline-middle text-amber-600">✦</div><div class="timeline-start mb-10 md:text-end"><time class="font-mono text-sm text-amber-700 dark:text-amber-400">2023</time><div class="text-xl font-extrabold">Untuk Dunia, Cinta, dan Kotornya</div><p class="mt-2 text-sm leading-7 text-base-content/65">Album berikutnya memperluas eksplorasi cerita dan pengalaman yang dituangkan ke dalam musik.</p></div><hr class="bg-amber-500"></li>
+   <li><hr class="bg-amber-500"><div class="timeline-middle text-amber-600">✦</div><div class="timeline-end mb-10"><time class="font-mono text-sm text-amber-700 dark:text-amber-400">Sekarang</time><div class="text-xl font-extrabold">Karya yang terus didengarkan</div><p class="mt-2 text-sm leading-7 text-base-content/65">Lagu-lagunya terus menemukan pendengar baru dan menjadi teman bagi berbagai cerita pribadi.</p></div></li>
+  </ul>
+ </div>
+</section>
+<section id="gallery" class="px-6 py-20 sm:py-24">
+ <div class="mx-auto max-w-6xl">
+  <div class="mb-9"><p class="mb-2 text-sm font-extrabold uppercase tracking-[.2em] text-amber-600 dark:text-amber-400">Visual diary</p><h2 class="text-4xl font-extrabold sm:text-5xl">Potongan suasana</h2><p class="mt-3 max-w-2xl text-base-content/65">Kumpulan visual yang melengkapi halaman apresiasi musik ini.</p></div>
+  <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
+   <img src="images/1.png" alt="Dokumentasi visual satu" class="h-52 w-full rounded-2xl object-cover transition hover:scale-[1.02] md:h-64">
+   <img src="images/2.png" alt="Dokumentasi visual dua" class="h-52 w-full rounded-2xl object-cover transition hover:scale-[1.02] md:h-64">
+   <img src="images/3.png" alt="Dokumentasi visual tiga" class="h-52 w-full rounded-2xl object-cover transition hover:scale-[1.02] md:h-64">
+   <img src="images/4.png" alt="Dokumentasi visual empat" class="h-52 w-full rounded-2xl object-cover transition hover:scale-[1.02] md:h-64">
+  </div>
+ </div>
+</section>
+<section class="bg-[#f5ead7] px-6 py-20 dark:bg-[#211a14]">
+ <div class="mx-auto max-w-3xl">
+  <div class="mb-8 text-center"><p class="mb-2 text-sm font-extrabold uppercase tracking-[.2em] text-amber-700 dark:text-amber-400">A little note</p><h2 class="text-3xl font-extrabold sm:text-4xl">Tentang halaman ini</h2></div>
+  <div class="join join-vertical w-full">
+   <div class="collapse join-item collapse-arrow border border-base-300 bg-base-100"><input type="radio" name="hustlebee-faq" checked="checked"><div class="collapse-title text-lg font-bold">Apa itu Hustle Bee?</div><div class="collapse-content text-sm leading-7 text-base-content/70">Hustle Bee adalah nama website untuk tugas pengembangan web ini. Halamannya dibuat sebagai jurnal musik sederhana yang mengangkat karya Nadin Amizah.</div></div>
+   <div class="collapse join-item collapse-arrow border border-base-300 bg-base-100"><input type="radio" name="hustlebee-faq"><div class="collapse-title text-lg font-bold">Apakah ini website resmi Nadin Amizah?</div><div class="collapse-content text-sm leading-7 text-base-content/70">Bukan. Website ini merupakan proyek latihan dan bentuk apresiasi penggemar. Seluruh nama dan karya tetap milik pemilik hak masing-masing.</div></div>
+   <div class="collapse join-item collapse-arrow border border-base-300 bg-base-100"><input type="radio" name="hustlebee-faq"><div class="collapse-title text-lg font-bold">Bagaimana cara melihat album atau lagu?</div><div class="collapse-content text-sm leading-7 text-base-content/70">Gunakan menu Album atau Lagu. Tombol pencarian akan membuka hasil pencarian judul terkait di Spotify.</div></div>
+  </div>
+ </div>
+</section>
+<section id="contact" class="relative overflow-hidden bg-[#35271c] px-6 py-20 text-[#fff6e8] sm:py-24">
+ <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-amber-400/20 blur-3xl"></div>
+ <div class="relative mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+  <div class="max-w-2xl"><span class="badge badge-warning mb-4 border-0 text-[#35271c]">Stay curious, keep listening</span><h2 class="text-4xl font-extrabold leading-tight sm:text-5xl">Musik selalu punya cerita untuk dibagikan.</h2><p class="mt-4 max-w-xl leading-8 text-white/70">Temukan lebih banyak karya dan dengarkan langsung melalui platform musik favoritmu.</p></div>
+  <a href="https://open.spotify.com/search/Nadin%20Amizah" target="_blank" rel="noopener noreferrer" class="btn btn-warning rounded-full border-0 px-8 text-[#35271c]">Cari Nadin Amizah ↗</a>
+ </div>
+</section>
+</main>
+<footer class="footer footer-center bg-[#211810] px-6 py-10 text-center text-[#f8edda]">
+ <a href="#home" class="text-2xl font-extrabold"><span class="mr-2">🐝</span>Hustle Bee</a>
+ <p class="max-w-xl text-sm text-white/60">Ruang apresiasi musik dan karya Nadin Amizah. Dibuat sebagai proyek pembelajaran HTML, Tailwind CSS, dan DaisyUI.</p>
+ <nav class="grid grid-flow-col gap-5 text-sm"><a href="#about" class="link link-hover">Cerita</a><a href="#albums" class="link link-hover">Album</a><a href="#songs" class="link link-hover">Lagu</a><a href="#gallery" class="link link-hover">Galeri</a></nav>
+ <p class="text-xs text-white/40">© 2026 Hustle Bee. Dibuat untuk keperluan pembelajaran.</p>
+</footer>
+<script>
+const themeButton=document.getElementById("theme-toggle");
+const themeIcon=document.getElementById("theme-icon");
+const root=document.documentElement;
+function setTheme(dark){
+ root.classList.toggle("dark",dark);
+ root.setAttribute("data-theme",dark?"dark":"light");
+ themeIcon.textContent=dark?"☀️":"🌙";
+ themeButton.setAttribute("aria-pressed",String(dark));
+ themeButton.setAttribute("aria-label",dark?"Aktifkan light mode":"Aktifkan dark mode");
+}
+setTheme(root.classList.contains("dark"));
+themeButton.addEventListener("click",()=>{
+ const dark=!root.classList.contains("dark");setTheme(dark);
+ try{localStorage.setItem("hustlebee-theme",dark?"dark":"light")}catch(e){}
+});
+document.querySelectorAll(".dropdown-content a").forEach(a=>a.addEventListener("click",()=>{
+ const trigger=a.closest(".dropdown")?.querySelector("button");if(trigger)trigger.blur();
+}));
+
+// AUTO SLIDE CAROUSEL LAGU
+const songCarousel = document.querySelector("#songs .carousel");
+if (songCarousel && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  // Gandakan kartu agar pergerakan bisa berulang
+  const originalWidth = songCarousel.scrollWidth;
+  [...songCarousel.children].forEach(card => {
+    songCarousel.appendChild(card.cloneNode(true));
+  });
+  // Nonaktifkan scroll snap agar gerakan lebih halus
+  songCarousel.style.scrollSnapType = "none";
+  songCarousel.style.scrollBehavior = "auto";
+  let position = 0;
+  let isPaused = false;
+  function autoSlide() {
+    if (!isPaused) {
+      position += 0.5;
+      // Kembali ke awal ketika mencapai setengah lintasan
+      if (position >= originalWidth) {
+        position = 0;
+      }
+      songCarousel.scrollLeft = position;
+    }
+    requestAnimationFrame(autoSlide);
+  }
+  // Berhenti sementara saat kursor berada di atas carousel
+  songCarousel.addEventListener("mouseenter", () => {
+    isPaused = true;
+  });
+  songCarousel.addEventListener("mouseleave", () => {
+    isPaused = false;
+  });
+  // Berhenti sementara saat disentuh di layar HP
+  songCarousel.addEventListener("touchstart", () => {
+    isPaused = true;
+  });
+  songCarousel.addEventListener("touchend", () => {
+    isPaused = false;
+  });
+  autoSlide();
+}
+
+const languageButton = document.getElementById("language-toggle");
+const originalTitle = "Hustle Bee — Music Journal";
+const arabicTitle = "Hustle Bee — مجلة موسيقية";
+const arabicTranslations = {"A little space for music lovers":"مساحة صغيرة لعشّاق الموسيقى","Welcome to Hustle Bee":"مرحبًا بكم في Hustle Bee","Cerita yang":"حكايات","hidup":"تنبض","lewat musik.":"بالموسيقى.","Sebuah halaman kecil untuk mengenal dan menikmati karya Nadin Amizah. Dari lirik yang terasa dekat sampai melodi yang menemani banyak cerita.":"مساحة صغيرة للتعرّف إلى أعمال نادين أمیزة والاستمتاع بها؛ من كلمات الأغاني القريبة من القلب إلى الألحان التي ترافق حكايات كثيرة.","Jelajahi Album":"استكشف الألبومات","Kenali Lebih Dekat":"تعرّف إليها أكثر","♫ Listen closely, feel every story.":"♫ أَصغِ جيدًا، واشعر بكل حكاية.","Behind the songs":"خلف الأغاني","Tentang Nadin Amizah":"عن نادين أمیزة","Nadin Amizah dikenal sebagai penyanyi dan penulis lagu Indonesia yang menghadirkan karya dengan nuansa personal, puitis, dan emosional. Lagu-lagunya sering mengangkat tema keluarga, kasih sayang, kehilangan, pertumbuhan, serta hubungan manusia dengan dirinya sendiri.":"نادين أمیزة مغنية وكاتبة أغانٍ إندونيسية تقدّم أعمالًا ذات طابع شخصي وشاعري وعاطفي. وتتناول أغانيها موضوعات الأسرة والمودة والفقد والنضج وعلاقة الإنسان بذاته.","Website ini dibuat sebagai ruang apresiasi sederhana. Bukan situs resmi, melainkan kumpulan informasi dan pilihan karya yang menarik untuk didengarkan kembali.":"أُنشئ هذا الموقع بوصفه مساحة بسيطة للاحتفاء بالموسيقى. وهو ليس موقعًا رسميًا، بل يجمع معلومات ومختارات من الأعمال التي تستحق الاستماع إليها مجددًا.","Fokus":"التركيز","Music":"الموسيقى","Karya dan cerita":"الأعمال والحكايات","Nuansa":"الطابع","Poetic":"شاعري","Lirik yang personal":"كلمات ذات طابع شخصي","Tema":"الموضوع","Feelings":"المشاعر","Cerita kehidupan":"حكايات الحياة","Discography corner":"ركن الأعمال الموسيقية","Album pilihan":"ألبومات مختارة","Dua album yang menjadi bagian penting dalam perjalanan musikal Nadin Amizah.":"ألبومان يشكّلان محطتين مهمتين في المسيرة الموسيقية لنادين أمیزة.","Album":"ألبوم","Personal stories":"حكايات شخصية","Life & love":"الحياة والحب","Album yang membawa pendengar menyusuri cerita tentang keluarga, masa kecil, penerimaan diri, dan proses bertumbuh.":"ألبوم يأخذ المستمع في رحلة عبر حكايات الأسرة والطفولة وتقبّل الذات والنمو.","Cari album ↗":"ابحث عن الألبوم ↗","Album yang mengeksplorasi berbagai sisi kehidupan, cinta, dan pengalaman manusia melalui warna musik serta lirik yang khas.":"ألبوم يستكشف جوانب متعددة من الحياة والحب والتجربة الإنسانية من خلال ألوان موسيقية وكلمات مميزة.","Press play":"اضغط للتشغيل","Lagu yang punya cerita":"أغانٍ تحمل حكايات","Beberapa lagu Nadin Amizah yang dapat kamu jelajahi. Geser daftar ini untuk melihat pilihan lainnya.":"مجموعة من أغاني نادين أمیزة لاكتشافها. حرّك القائمة للاطلاع على المزيد من الاختيارات.","Lagu pilihan":"أغنية مختارة","Tentang ikatan, kasih sayang, dan hubungan anak dengan ibu.":"عن الترابط والمودة والعلاقة بين الابن وأمه.","Sebuah lagu tentang merelakan dan menerima perpisahan.":"أغنية عن التخلّي وتقبّل الفراق.","Lagu dengan kisah tentang cinta, keraguan, dan penerimaan.":"أغنية تحكي عن الحب والتردد والتقبّل.","Pilihan lagu untuk menemani suasana yang lebih tenang.":"اختيار موسيقي يرافق الأوقات الهادئة.","Lagu tentang rasa dihargai dan diterima dengan utuh.":"أغنية عن الشعور بالتقدير والتقبّل بكل ما فينا.","Temukan lagu ↗":"اكتشف الأغنية ↗","Click \"Temukan Lagu\", jika ingin mendengarkan.":"اضغط على «اكتشف الأغنية» للاستماع إليها.","A musical journey":"رحلة موسيقية","Perjalanan bermusik":"المسيرة الموسيقية","Beberapa penanda perjalanan karya yang dapat dikenali dari diskografi Nadin Amizah.":"محطات بارزة في مسيرة نادين أمیزة كما تظهر في أعمالها الموسيقية.","Awal dikenal publik":"بداية الشهرة","Nadin mulai dikenal melalui karya musik dan kolaborasi pada awal perjalanan kariernya.":"بدأ الجمهور يتعرّف إلى نادين من خلال أعمالها الموسيقية وتعاوناتها في بدايات مسيرتها.","Album penuh pertamanya menghadirkan rangkaian lagu dengan tema keluarga, diri sendiri, dan pertumbuhan.":"قدّم ألبومها الكامل الأول مجموعة من الأغاني التي تتناول الأسرة والذات والنمو.","Album berikutnya memperluas eksplorasi cerita dan pengalaman yang dituangkan ke dalam musik.":"وسّع ألبومها التالي مساحة استكشاف الحكايات والتجارب التي تعبّر عنها بالموسيقى.","Sekarang":"الحاضر","Karya yang terus didengarkan":"أعمال يواصل الجمهور الاستماع إليها","Lagu-lagunya terus menemukan pendengar baru dan menjadi teman bagi berbagai cerita pribadi.":"تواصل أغانيها الوصول إلى مستمعين جدد، وترافق حكاياتهم وتجاربهم الشخصية.","Visual diary":"مذكرات بصرية","Potongan suasana":"لمحات من الأجواء","Kumpulan visual yang melengkapi halaman apresiasi musik ini.":"مجموعة من الصور التي تُكمل صفحة الاحتفاء بالموسيقى.","A little note":"ملاحظة صغيرة","Tentang halaman ini":"عن هذه الصفحة","Apa itu Hustle Bee?":"ما هو Hustle Bee؟","Hustle Bee adalah nama website untuk tugas pengembangan web ini. Halamannya dibuat sebagai jurnal musik sederhana yang mengangkat karya Nadin Amizah.":"Hustle Bee هو اسم هذا الموقع المُعدّ ضمن مشروع لتطوير الويب. صُمّمت الصفحة كمجلة موسيقية بسيطة تسلّط الضوء على أعمال نادين أمیزة.","Apakah ini website resmi Nadin Amizah?":"هل هذا هو الموقع الرسمي لنادين أمیزة؟","Bukan. Website ini merupakan proyek latihan dan bentuk apresiasi penggemar. Seluruh nama dan karya tetap milik pemالك hak masing-masing.":"لا. هذا الموقع مشروع تدريبي وتعبير عن تقدير المعجبين. وتظل جميع الأسماء والأعمال ملكًا لأصحاب الحقوق المعنيين.","Bukan. Website ini merupakan proyek latihan dan bentuk apresiasi penggemar. Seluruh nama dan karya tetap milik pemilik hak masing-masing.":"لا. هذا الموقع مشروع تدريبي وتعبير عن تقدير المعجبين. وتظل جميع الأسماء والأعمال ملكًا لأصحاب الحقوق المعنيين.","Bagaimana cara melihat album atau lagu?":"كيف يمكن مشاهدة الألبومات أو الأغاني؟","Gunakan menu Album atau Lagu. Tombol pencarian akan membuka hasil pencarian judul terkait di Spotify.":"استخدم قائمتي الألبومات أو الأغاني. سيفتح زر البحث نتائج العنوان المطلوب على Spotify.","Stay curious, keep listening":"حافظ على فضولك، وواصل الاستماع","Musik selalu punya cerita untuk dibagikan.":"للموسيقى دائمًا حكاية تستحق المشاركة.","Temukan lebih banyak karya dan dengarkan langsung melalui platform musik favoritmu.":"اكتشف المزيد من الأعمال واستمع إليها مباشرة عبر منصتك الموسيقية المفضلة.","Cari Nadin Amizah ↗":"ابحث عن نادين أمیزة ↗","Ruang apresiasi musik dan karya Nadin Amizah. Dibuat sebagai proyek pembelajaran HTML, Tailwind CSS, dan DaisyUI.":"مساحة للاحتفاء بالموسيقى وأعمال نادين أمیزة. أُنشئت كمشروع تعليمي باستخدام HTML وTailwind CSS وDaisyUI.","© 2026 Hustle Bee. Dibuat untuk keperluan pembelajaran.":"© 2026 Hustle Bee. أُنشئ لأغراض تعليمية."};
+const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+const pageTextNodes = [];
+while (walker.nextNode()) pageTextNodes.push(walker.currentNode);
+let currentLanguage = "id";
+
+function setLanguage(language) {
+  const isArabic = language === "ar";
+  pageTextNodes.forEach(node => {
+    const original = node.__hustleBeeOriginal ?? node.nodeValue;
+    if (node.__hustleBeeOriginal === undefined) node.__hustleBeeOriginal = original;
+    const trimmed = original.trim();
+    if (!trimmed) return;
+    const translated = arabicTranslations[trimmed];
+    if (isArabic && translated) {
+      node.nodeValue = original.replace(trimmed, translated);
+    } else {
+      node.nodeValue = original;
+    }
+  });
+
+  currentLanguage = language;
+  document.documentElement.lang = isArabic ? "ar" : "id";
+  document.documentElement.dir = isArabic ? "rtl" : "ltr";
+  document.title = isArabic ? arabicTitle : originalTitle;
+  languageButton.textContent = isArabic ? "INDO" : "العربية";
+  languageButton.setAttribute("aria-pressed", String(isArabic));
+  languageButton.setAttribute(
+    "aria-label",
+    isArabic ? "Switch to Indonesian" : "التبديل إلى اللغة العربية"
+  );
+  try { localStorage.setItem("hustlebee-language", language); } catch (e) {}
+}
+
+languageButton.addEventListener("click", () => {
+  setLanguage(currentLanguage === "id" ? "ar" : "id");
+});
+
+
+try {
+  const savedLanguage = localStorage.getItem("hustlebee-language");
+  if (savedLanguage === "ar") setLanguage("ar");
+} catch (e) {}
+</script>
+</body>
+</html>
